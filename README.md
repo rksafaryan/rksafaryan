@@ -2,52 +2,57 @@
 
 <p align="center">
   <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1000&color=58A6FF&center=true&vCenter=true&width=520&lines=Math+%C3%97+Machine+Learning;Riemannian+geometry+on+matrix+manifolds;Backend+in+Go+%2B+Docker;Grinding+algorithms+one+problem+at+a+time" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1000&color=58A6FF&center=true&vCenter=true&width=560&lines=ML+engineer+in+Search+%26+Recommendations;Embeddings+%C2%B7+Retrieval+%C2%B7+Ranking;Reading+everything+about+LLMs+and+AI;Math+background%2C+ML+mindset" alt="Typing SVG" />
   </a>
 </p>
 
 <p align="center">
-  I like problems where <b>mathematics meets code</b> — from optimisation on Stiefel and Grassmann manifolds
-  to small backend services and classic algorithm puzzles.
+  I work on <b>search and recommender systems</b> — helping people find the right thing among millions.<br/>
+  Outside of work I follow the <b>LLM and AI</b> research closely and love turning papers into running code.
 </p>
 
 ---
 
+### 🎯 What I focus on
+
+<table>
+  <tr>
+    <td width="33%" valign="top">
+      <h4>🔎 Search & Retrieval</h4>
+      Embedding models, vector search, candidate generation, relevance and ranking.
+    </td>
+    <td width="33%" valign="top">
+      <h4>🧲 Recommendations</h4>
+      Item-to-item and personalised recommendations, representation learning, offline &amp; online evaluation.
+    </td>
+    <td width="33%" valign="top">
+      <h4>🧠 LLMs & AI</h4>
+      Keeping up with LLM research: transformers, retrieval-augmented generation, agents and what's next.
+    </td>
+  </tr>
+</table>
+
 ### 🧭 About me
 
-- 🔬 Wrote a paper on **differentiating the mean on Stiefel and Grassmann manifolds** — code in [ManiMeanPy](https://github.com/rksafaryan/ManiMeanPy)
-- 🤖 Interested in **machine learning**, neural approaches to formal concept analysis and applied linear algebra
-- ⚙️ Build backend services with **Go** and **Docker**
-- 🧩 Currently sharpening my **algorithms & data structures** skills on interview-style problems
+- 💼 ML in **search & recommendations** — retrieval, ranking and embeddings at scale
+- 📚 Constantly reading about **LLMs and AI** — papers, blog posts and new open models
+- 📐 Strong **math** foundation — wrote a paper on [differentiating the mean on Stiefel & Grassmann manifolds](https://github.com/rksafaryan/ManiMeanPy)
+- 🧩 Enjoy **algorithms & data structures** — always up for a good problem
 
-### 🛠️ Tech I work with
+### 🛠️ Toolbox
 
 <p>
   <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
-  <img src="https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white" />
-  <img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white" />
   <img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white" />
+  <img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white" />
+  <img src="https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white" />
+  <img src="https://img.shields.io/badge/Hugging%20Face-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black" />
   <img src="https://img.shields.io/badge/Go-00ADD8?style=for-the-badge&logo=go&logoColor=white" />
   <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" />
-  <img src="https://img.shields.io/badge/LaTeX-008080?style=for-the-badge&logo=latex&logoColor=white" />
   <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" />
 </p>
 
-### 📌 Featured projects
-
-| Project | What it is | Stack |
-|---|---|---|
-| [**ManiMeanPy**](https://github.com/rksafaryan/ManiMeanPy) | Code for my paper on differentiating the mean on Stiefel & Grassmann manifolds | Python · Jupyter |
-| [**carcatalogue**](https://github.com/rksafaryan/carcatalogue) | A car catalogue service, containerised with Docker | Go · Docker |
-| [**Neural_FCA_HW**](https://github.com/rksafaryan/Neural_FCA_HW) | Experiments with neural formal concept analysis | Python · Jupyter |
-| [**BeKindBot**](https://github.com/rksafaryan/BeKindBot) | A bot project built in notebooks | Python · Jupyter |
-
-### 📊 GitHub stats
-
-<p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=rksafaryan&show_icons=true&theme=github_dark&hide_border=true&count_private=true" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=rksafaryan&layout=compact&theme=github_dark&hide_border=true" />
-</p>
+### 📊 GitHub activity
 
 <p align="center">
   <img src="https://github-readme-activity-graph.vercel.app/graph?username=rksafaryan&theme=github-compact&hide_border=true&area=true" width="95%" />
@@ -56,5 +61,5 @@
 ---
 
 <p align="center">
-  <i>“Pure mathematics is, in its way, the poetry of logical ideas.” — Albert Einstein</i>
+  <i>Always happy to chat about search, recsys and LLMs — feel free to reach out.</i>
 </p>
